@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٢. DDR4 وDDR5 | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="الفرق وليه مش بتركب على بعض.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٢. DDR4 وDDR5 | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="الفرق وليه مش بتركب على بعض.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: الرامات (RAM)</a></p>
+<h1><span class="num">١٢</span>DDR4 وDDR5</h1>
+<p class="promise">الفرق وليه مش بتركب على بعض.</p>
+<p class="organ">العضو: الذاكرة القصيرة</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين DDR4 وDDR5 من غير ما تحفظ أرقام.</li><li>تعرف ليه الاتنين مش بيركّبوا على بعض، وإيه اللي بيحدد نوعك.</li><li>تقرا مواصفات رام حقيقية وتعرف سرعتها معناها إيه.</li></ul></section>
+
+<h2>العضو: الذاكرة القصيرة</h2>
+<p>الرام زي أي حاجة في الجسم ليها أجيال. الجيل الجديد مش بيتركب مكان القديم، زي ما عضو من جسم تاني مش هيركب عندك. الفرق بين DDR4 وDDR5 هو الفرق بين جيلين، والدرس ده بيفرق بينهم من غير تعقيد.</p>
+
+<h2>الاسم معناه إيه</h2>
+<p>DDR اختصار Double Data Rate، يعني نقل البيانات مرتين في النبضة الواحدة. الرقم اللي بعده هو الجيل: ٤ أو ٥. والأرقام الكبيرة اللي زي 3200 أو 4800 دي سرعة النقل بالميجا-نقل في الثانية (MT/s).</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>الجدول الرسمي للفرق</h2>
+<p>الأرقام دي من جدول JEDEC في مقالة Kingston عن فرق الأجيال (منشورة سبتمبر ٢٠٢٦):</p>
+<div class="tblw"><table class="tbl">
+<tr><th>البند</th><th class="ltr">DDR4</th><th class="ltr">DDR5</th></tr>
+<tr><td>مدى السرعة</td><td class="ltr">2133 - 3200 MT/s</td><td class="ltr">4800 - 9200 MT/s</td></tr>
+<tr><td>الفولت</td><td class="ltr">1.2 V</td><td class="ltr">1.1 V</td></tr>
+<tr><td>إدارة الطاقة</td><td>على اللوحة الأم</td><td>على الشريحة نفسها</td></tr>
+<tr><td>عرض البيانات</td><td class="ltr">قناة واحدة 64-bit</td><td class="ltr">قناتين 32-bit</td></tr>
+<tr><td>تصحيح أخطاء داخلي (On-Die ECC)</td><td>مفيش</td><td>موجود</td></tr>
+</table></div>
+<p>لاحظ أول سطر: DDR5 بيبدأ من 4800، وده أعلى من آخر رقم في DDR4 (3200). لكن الفرق مش في الرقم بس، فيه تغييرات جوه الشريحة نفسها.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>ليه مش بيركّبوا على بعض؟</h2>
+<p>Kingston كاتبة بالنص إن الجيلين «مش متوافقين في السوكت»: أطراف التوصيل مختلفة، والفولت مختلف، وفيه فتحة (key notch) في مكان مختلف في الشريحة علشان يستحيل تركب الغلط. لوحة DDR4 بتاخد DDR4 بس، ولوحة DDR5 بتاخد DDR5 بس.</p>
+<p>يعني لو عندك لوحة قديمة ورام DDR4، وعايز DDR5، مش هتشتري رام بس: هتغيّر اللوحة والرام، وساعات المعالج كمان.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>مين بيحدد النوع؟</h2>
+<p>بص على صفحات الشركات:</p>
+<div class="tblw"><table class="tbl">
+<tr><th>المعالج</th><th>الرام المدعومة</th></tr>
+<tr><td class="ltr">AMD Ryzen 5 5600</td><td class="ltr">DDR4 فقط</td></tr>
+<tr><td class="ltr">Intel Core i5-12400</td><td class="ltr">DDR4-3200 أو DDR5-4800</td></tr>
+<tr><td class="ltr">Intel Core i5-13600K</td><td class="ltr">DDR4-3200 أو DDR5-5600</td></tr>
+</table></div>
+<p>المعالج بيقول هو بيدعم إيه، واللوحة الأم هي اللي بتقرر إيه اللي هيبقى فيها فعليًا. لوحة فيها فتحات DDR4 مش هتاخد DDR5 حتى لو المعالج يدعم الاتنين.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الجيل الأعلى مش أسرع في كل حاجة.</b> الرقم الأعلى معناه نقل بيانات أسرع، مش معناه إن كل برنامج هيبقى أسرع. الفرق بيبان في شغل معين، وباقي القطع لازم تكون على نفس المستوى.</li>
+<li><b>الأجيال مش زي أعضاء الجسم في التوافق.</b> في الجسم الأعضاء بتتعاون؛ في الكمبيوتر الجيل الغلط مش بيركب أصلًا، مش بيشتغل ببطء.</li>
+<li><b>الفتحة مختلفة مش علشان تصعّب عليك.</b> هي حماية: لو ركّبت شريحة بفولت مختلف بالعافية، ممكن تحرق اللوحة أو الرام.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>DDR4 وDDR5 بيركّبوا على نفس اللوحة؟</summary><p>لأ. أطرافهم مختلفة والفتحة في مكان مختلف، وكل لوحة بتاخد جيل واحد بس.</p></details><details><summary>إيه أعلى سرعة في DDR4 حسب جدول Kingston؟</summary><p>3200 MT/s، وDDR5 بيبدأ من 4800.</p></details><details><summary>لو معالجك يدعم DDR4 وDDR5، إيه اللي يحدد إنت هتستخدم أنهي واحد؟</summary><p>اللوحة الأم. لو فتحاتها DDR4 يبقى DDR4، ولو DDR5 يبقى DDR5.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.kingston.com/en/blog/pc-performance/ddr-memory-generation-differences" rel="noopener" target="_blank">Kingston: DDR4 vs DDR5 DRAM (جدول JEDEC، سبتمبر ٢٠٢٦)</a></li><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-13600K - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-11.html" class="nav-a"><span>الدرس السابق →</span><b>١١. كام جيجا تحتاج؟</b></a><a href="lesson-13.html" class="nav-a nxt"><span>← الدرس التالي</span><b>١٣. الـDual Channel والتردد</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>

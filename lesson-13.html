@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٣. الـDual Channel والتردد | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="ليه تركّب رامتين مش واحدة.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٣. الـDual Channel والتردد | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="ليه تركّب رامتين مش واحدة.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: الرامات (RAM)</a></p>
+<h1><span class="num">١٣</span>الـDual Channel والتردد</h1>
+<p class="promise">ليه تركّب رامتين مش واحدة.</p>
+<p class="organ">العضو: الذاكرة القصيرة</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفهم يعني إيه قناة (Channel) وليه رامتين أحسن من واحدة بنفس السعة.</li><li>تشوف بأرقام رسمية إزاي السرعة بتنزل لما تملأ كل الفتحات.</li><li>تعرف تركّب الرام صح، وتقرا السرعة الحقيقية من صفحة الشركة.</li></ul></section>
+
+<h2>العضو: الذاكرة القصيرة</h2>
+<p>الذاكرة القصيرة في الجسم مش طريق واحد، فيه مسارات بتوصل المعلومات. الرام كمان: اللوحة بتوصلها بالمعالج على <b>قنوات</b>، وعدد القنوات هو عرض الطريق. لو حطيت رام في قناة واحدة، الطريق ضيّق، ولو حطيت في قناتين، الطريق أوسع.</p>
+
+<h2>القنوات</h2>
+<p>المعالجات في المثال بتدعم <b>قناتين</b>: AMD Ryzen 5 5600 كاتبة <span class="ltr">Memory Channels 2</span>، وIntel Core i5-12400 كاتبة <span class="ltr">Max # of Memory Channels 2</span>. يعني اللوحة فيها قناتين، وكل قناة ليها فتحات رام.</p>
+<p>رام واحدة = قناة واحدة شغالة. رامتين في القناتين = الاتنين شغالين مع بعض. وده اسمه <b>Dual Channel</b>، ومعناه إن عرض النقل بيتضاعف، مش إن السرعة بتتضاعف في كل حاجة.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>الشركة نفسها بتقول السرعة بتنزل</h2>
+<p>AMD كاتبة في صفحة Ryzen 5 5600 جدول سرعات الرام حسب عدد الشرائح ونوعها:</p>
+<div class="tblw"><table class="tbl">
+<tr><th>عدد الشرائح</th><th>نوع الشريحة</th><th>السرعة الرسمية</th></tr>
+<tr><td class="ltr">2</td><td class="ltr">Single Rank (1R)</td><td class="ltr">DDR4-3200</td></tr>
+<tr><td class="ltr">2</td><td class="ltr">Dual Rank (2R)</td><td class="ltr">DDR4-3200</td></tr>
+<tr><td class="ltr">4</td><td class="ltr">Single Rank (1R)</td><td class="ltr">DDR4-2933</td></tr>
+<tr><td class="ltr">4</td><td class="ltr">Dual Rank (2R)</td><td class="ltr">DDR4-2667</td></tr>
+</table></div>
+<p>اقرا آخر سطرين: لما تحط ٤ شرائح، السرعة الرسمية بتنزل من 3200 لـ2933 أو 2667. يعني «أربع رامات» مش دايمًا أحسن من اتنين. الشركة بتقولك الرقم بنفسها، مش محتاج تجرب.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>٨ + ٨ ولا ١٦ واحدة؟</h2>
+<p>نفس السعة، فرق في الطريق. رامتين ٨ جيجا في القناتين بيدّوك ١٦ جيجا على قناتين. رام واحدة ١٦ بتديك نفس الـ١٦ جيجا على قناة واحدة.</p>
+<p>ولو جهازك فيه ٤ فتحات، متحطش رام في الفتحة اللي على الناحية لوحدها وتسيبه التانية فاضية. اللوحة بتقول في دليلها أنهي فتحتين يشتغلوا مع بعض (غالبًا اللي بلون واحد أو مكتوب عليهم A2 وB2)، والصح إنك تقراها قبل ما تركّب.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>السرعة اللي على العلبة مش دايمًا اللي هتشتغل</h2>
+<p>لو جبت رام مكتوب عليها 3600 ومحطتها في جهاز معالج بيعلن 3200، الجهاز هيشتغل على 3200 في الغالب، لأن أي سرعة أعلى من الرقم الرسمي بتعتبر <b>Overclocking</b>.</p>
+<p>إنتل بتسمي بروفايل التعديل ده XMP، وبتوصفه إنه بيشغّل الرام على سرعات أعلى من الإعدادات القياسية ببروفايلات مجهزة ومختبرة. وAMD عندها EXPO على منصات AM5 (DDR5). البروفايلات دي محتاجة لوحة أم بتدعمها، ولازم تفعّلها بنفسك من الـBIOS.</p>
+<p>يعني قبل ما تدفع في سرعة أعلى، شوف صفحة المعالج وصفحة اللوحة: أقصى سرعة مدعومة إيه. الرقم اللي على العلبة مش وعد.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الذاكرة القصيرة في الجسم مش قنوات، هي شبكة واحدة متصلة.</b> الرام بتشتغل على قناتين منفصلتين على اللوحة، واللي بيحددهم المعالج واللوحة، مش الدماغ.</li>
+<li><b>القناتين مش «ضعف السرعة».</b> بيزودوا عرض الطريق، والاستفادة بتختلف حسب البرنامج. الألعاب والبرامج اللي بتستخدم الرسومات بتستفيد أكتر من غيرها.</li>
+<li><b>الأربع فتحات مش أربع قنوات.</b> معالج بقناتين بيفضل قناتين، والفتحات الزيادة بتتقسم عليهم، وساعات بتنزّل السرعة زي ما شفت في الجدول.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>إيه معنى Dual Channel؟</summary><p>إن الرام متوزعة على قناتين شغالين مع بعض، فبيبقى فيه مسارين لنقل البيانات بدل واحد.</p></details><details><summary>إيه اللي بيحصل لسرعة الرام لو حطيت ٤ شرائح Dual Rank على Ryzen 5 5600؟</summary><p>السرعة الرسمية بتنزل لـDDR4-2667، حسب جدول AMD.</p></details><details><summary>رامتين ٨ جيجا ولا رام واحدة ١٦، إيه الأفضل ولماذا؟</summary><p>رامتين ٨ أحسن، لأنهم بيشتغلوا على قناتين (Dual Channel) بنفس السعة الكلية.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية (سرعات الرام حسب عدد الشرائح)</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية (عدد قنوات الرام)</a></li><li><a href="https://www.kingston.com/en/memory/memory-population-rules" rel="noopener" target="_blank">Kingston: قواعد توزيع الرام حسب الشيبسِت والمعالج</a></li><li><a href="https://www.intel.com/content/www/us/en/gaming/extreme-memory-profile-xmp.html" rel="noopener" target="_blank">Intel: بروفايل XMP لسرعة الرام</a></li><li><a href="https://www.amd.com/en/products/processors/technologies/expo.html" rel="noopener" target="_blank">AMD: تقنية EXPO</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-12.html" class="nav-a"><span>الدرس السابق →</span><b>١٢. DDR4 وDDR5</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>١٤. HDD وSSD</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
