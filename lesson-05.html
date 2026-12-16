@@ -24,9 +24,12 @@
 <p class="crumb"><a href="index.html#curriculum">الوحدة: المعالج (CPU)</a></p>
 <h1><span class="num">٥</span>الأنوية والـThreads</h1>
 <p class="promise">يعني إيه 8 أنوية و16 Thread.</p>
+<p class="organ">العضو: العقل</p>
 <p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
-<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين النواة والـThread وتعرف ليه ٦ أنوية بتطلع ١٢ Thread.</li><li>تعرف ليه ٦ أنوية مش زي ١٢ نواة، وإمتى الفرق ده يبان في شغلك.</li><li>تفهم يعني إيه نواة أداء ونواة كفاءة في معالجات إنتل الحديثة من أرقام رسمية.</li></ul></section>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين النواة والـThread وتعرف ليه ٦ أنوية بتطلع ١٢ Thread.</li><li>تعرف ليه ٦ أنوية مش زي ١٢ نواة، وإمتى الفرق ده يبان في شغلك.</li><li>تفهم يعني إيه نواة أداء ونواة كفاءة في معالجات إنتل الحديثة من أرقام رسمية.</li><li>تربط الدرس بالعضو: العقل بيتقسم على شغل، والأنوية مش أفكار.</li></ul></section>
 
+<h2>العضو: العقل</h2>
+<p>العقل في جسمك واحد، لكنه بيعمل حاجات كتير في نفس الوقت: بيتنفس وانت بتتكلم، وبيحافظ على توازنك وانت ماشي. المعالج كمان جواه أكتر من نواة، وكل نواة بتشتغل على حاجة. الدرس ده عن إزاي العقل بيتقسم على شغل أكتر من حاجة.</p>
 <h2>النواة (Core)</h2>
 <p>النواة هي وحدة حساب كاملة جوه المعالج. المعالج اللي فيه ٦ أنوية يقدر يشتغل على ٦ حاجات مختلفة في نفس اللحظة، بشرط إن البرامج تكون مقسومة صح. كل نواة ليها شغلها، وبيتشاركوا في الكاش الكبير.</p>
 
@@ -52,6 +55,12 @@
 </section>
 
 <div class="note"><b>خلي بالك:</b> الأنوية الأداء والكفاءة مش حكاية تسويق. إنتل بتكتب العددين في صفحة كل معالج. لو المعالج مكتوب عليه ٦ أنوية أداء و٠ كفاءة، يبقى كل الأنوية من نفس النوع، وده مش عيب، ده وصف.</div>
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الأنوية مش أجزاء من مخ.</b> النواة وحدة حساب كاملة، مش «فص» من دماغ، ومفيش نواة بتفكر.</li>
+<li><b>الـThread مش مسار تفكير.</b> هو مسار أوامر. لما نقول نواة بتشتغل على مسارين، معناه إنها بتبدّل بينهم بسرعة، مش إنها بتفكر في حاجتين.</li>
+<li><b>الأنوية الأكتر مش أسرع في كل حاجة.</b> لو البرنامج بيستخدم مسار واحد، الأنوية الزيادة مش هتساعد. الجسم بيتقاس بالشغل اللي عنده، مش بعدد الأعضاء.</li>
+</ul>
 
 <section class="check"><h2>اختبر نفسك</h2><details><summary>٦ أنوية و١٢ Thread، يعني عندك ١٢ نواة؟</summary><p>لأ. عندك ٦ أنوية حقيقية، كل واحدة بتظهر للبرامج كأنها اتنين. القوة الحقيقية هي الستة.</p></details><details><summary>إيه اسم التقنية عند إنتل وإيه اسمها عند AMD؟</summary><p>عند إنتل Hyper-Threading، وعند AMD SMT. الفكرة واحدة: نواة واحدة تظهر كمسارين.</p></details><details><summary>i5-13600K فيه كام نواة أداء وكام كفاءة، وإزاي يطلع ٢٠ Thread؟</summary><p>٦ أنوية أداء + ٨ أنوية كفاءة. الحساب: ٦×٢ = ١٢، زائد ٨ = ٢٠.</p></details><details><summary>إزاي تعرف إن برنامجك بيستخدم نواة واحدة بس؟</summary><p>من Task Manager وانت شغال عليه: لو مربع أو اتنين بس بيتحركوا، يبقى مش مستخدم الباقي.</p></details></section>
 <section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.intel.com/content/www/us/en/gaming/resources/hyper-threading.html" rel="noopener" target="_blank">Intel: What Is Hyper-Threading?</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-13600K - المواصفات الرسمية</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية</a></li><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>

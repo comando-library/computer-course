@@ -45,6 +45,7 @@ a{color:var(--blue2)}
 .lesson h1{font-size:clamp(28px,5vw,42px);line-height:1.4;margin:6px 0 4px;display:flex;align-items:center;gap:14px}
 .num{min-width:54px;height:54px;border-radius:15px;background:var(--blue);display:grid;place-items:center;font-size:26px}
 .promise{font-size:21px;color:var(--text2);margin:4px 0}
+.organ{display:inline-block;background:var(--soft);border:1px solid rgba(59,130,246,.35);color:var(--blue2);border-radius:99px;font-size:14px;padding:2px 14px;margin:8px 0 0;font-weight:700}
 .meta{color:var(--muted);font-size:14px;margin:0 0 20px}
 .lesson h2{font-size:24px;margin:34px 0 6px}
 .lesson h3{font-size:19px;margin:22px 0 2px;color:var(--blue2)}
