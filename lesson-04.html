@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٤. المعالج ببساطة | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="مخ الكمبيوتر بيعمل إيه بالظبط.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٤. المعالج ببساطة | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="مخ الكمبيوتر بيعمل إيه بالظبط.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: المعالج (CPU)</a></p>
+<h1><span class="num">٤</span>المعالج ببساطة</h1>
+<p class="promise">مخ الكمبيوتر بيعمل إيه بالظبط.</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تعرف المعالج بيعمل إيه في الجهاز، وإيه اللي بيحصل من أول ما تدوس على برنامج.</li><li>تفهم معنى نواة وسرعة وكاش من غير تفاصيل (كل واحد ليه درسه).</li><li>تقرا مواصفات معالج حقيقي من صفحة الشركة وتعرف أي رقم يهمك.</li></ul></section>
+
+<h2>المعالج هو اللي بينفّذ</h2>
+<p>كل برنامج على جهازك، من الرسام للعبة، هو في الآخر قايمة أوامر بسيطة: اجمع الرقمين دول، قارن، انقل الرقم ده مكان كده، اعرض حاجة على الشاشة. المعالج (CPU) هو القطعة اللي بتقرا الأوامر دي وتنفذها. من غيره مفيش حاجة بتشتغل خالص.</p>
+
+<h2>شغله في أربع خطوات</h2>
+<ol>
+<li><b>يجيب</b> الأمر من الرام.</li>
+<li><b>يفهمه</b> ويعرف هو أمر إيه.</li>
+<li><b>ينفذه</b>: يحسب أو يقارن أو ينقل بيانات.</li>
+<li><b>يرجّع</b> النتيجة للرام أو للقطعة اللي طلبتها.</li>
+</ol>
+<p>وبيكرر الأربعة دول مليارات المرات في الثانية. عشان كده سرعة المعالج بتتقاس بالجيجاهرتز، والدرس ٦ مخصص للرقم ده بالظبط.</p>
+
+<h2>المعالج مش حاجة واحدة جواه</h2>
+<p>اللي بتشتريه شريحة صغيرة، بس جواها حاجات كتير: <b>أنوية</b> هي اللي بتحسب فعلًا، و<b>كاش</b> ذاكرة صغيرة سريعة جواه، ووحدات بتتكلم مع الرام ومع الشاشة. والاسم اللي على العلبة هو اللي بيقول لك جواه إيه.</p>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>معالج حقيقي: Intel Core i5-12400</h2>
+<p>دي أرقام من صفحة إنتل الرسمية للمعالج ده. خمس سطور بس بيوصفوه:</p>
+<div class="tblw"><table class="tbl">
+<tr><th>البند</th><th>القيمة</th><th>يعني إيه</th></tr>
+<tr><td>الأنوية</td><td class="ltr">6</td><td>ستة «عقول» جوه المعالج.</td></tr>
+<tr><td>الـThreads</td><td class="ltr">12</td><td>كل نواة بتظهر كأنها اتنين للبرامج (درس ٥).</td></tr>
+<tr><td>السرعة الأساسية</td><td class="ltr">2.50 GHz</td><td>سرعته في الشغل الطويل المستمر.</td></tr>
+<tr><td>أقصى سرعة</td><td class="ltr">4.40 GHz</td><td>أعلى سرعة بيوصلها لفترات قصيرة.</td></tr>
+<tr><td>الكاش</td><td class="ltr">18 MB</td><td>ذاكرة سريعة جوه المعالج.</td></tr>
+<tr><td>الاستهلاك</td><td class="ltr">65 W / 117 W</td><td>أساسي وأقصى. الفرق بينهم مهم في درس التبريد.</td></tr>
+<tr><td>السوكت</td><td class="ltr">FCLGA1700</td><td>شكل الفتحة اللي بيركب فيها على اللوحة الأم.</td></tr>
+<tr><td>الرام</td><td class="ltr">DDR4-3200 / DDR5-4800</td><td>بيشتغل مع نوعين الرام، كل واحد بسرعة مختلفة.</td></tr>
+</table></div>
+<p>لاحظ إن المعالج ده بيتعامل مع جيلين رام مختلفين. ده معناه إن اختيارك للوحة الأم هو اللي بيحدد هتستخدم أنهي نوع، مش المعالج لوحده.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>شوفه بنفسك على جهازك</h2>
+<p>على ويندوز: دوس <code class="bits">Ctrl+Shift+Esc</code> وهتلاقي Task Manager، وبعدين تبويب Performance واختار CPU. هتلاقي رسم بياني لكل Thread. لو المعالج ٦ أنوية و١٢ Thread هتلاقي ١٢ مربع صغير. العدد ده هو اللي البرامج بتشتغل عليه في نفس اللحظة.</p>
+<p>ولو الرسم كله واقف عند ١٠٠٪ تقريبًا وانت مش بتعمل حاجة تقيلة، يبقى فيه برنامج بياكل المعالج، مش المعالج هو الضعيف. الدرس ٢٨ هيعلمك تلاقيه إزاي.</p>
+</section>
+
+<div class="note"><b>خلي بالك:</b> المعالج مش بيشتغل لوحده. بيقرا ويكتب في الرام، وبيتكلم مع باقي القطع من خلال اللوحة الأم. معالج قوي مع رام قليلة زي طباخ شاطر على رخامة صغيرة (فاكر مثال الدرس الأول؟).</div>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>المعالج بيعمل إيه في جملة واحدة؟</summary><p>بيقرا أوامر البرنامج من الرام وينفذها ويرجّع النتيجة. هو القطعة اللي بتنفذ، مش اللي بتحفظ.</p></details><details><summary>٤.٤٠ جيجاهرتز معناها إيه؟</summary><p>حوالي ٤.٤ مليار نبضة في الثانية. ودي أقصى سرعة للمعالج في المثال، مش سرعته طول الوقت.</p></details><details><summary>إزاي تعرف عدد الـThreads لمعالج من غير ما تفتح الجهاز؟</summary><p>من صفحة الشركة الرسمية (زي صفحة إنتل للمعالج) أو من صفحة AMD لو المعالج رايزن. الرقم مكتوب في خانة Total Threads.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية</a></li><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-03.html" class="nav-a"><span>الدرس السابق →</span><b>٣. الهاردوير والسوفتوير</b></a><a href="lesson-05.html" class="nav-a nxt"><span>← الدرس التالي</span><b>٥. الأنوية والـThreads</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>

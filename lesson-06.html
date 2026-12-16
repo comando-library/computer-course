@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٦. السرعة (GHz) والكاش | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="ليه الرقم الأعلى مش دايمًا الأسرع.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٦. السرعة (GHz) والكاش | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="ليه الرقم الأعلى مش دايمًا الأسرع.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: المعالج (CPU)</a></p>
+<h1><span class="num">٦</span>السرعة (GHz) والكاش</h1>
+<p class="promise">ليه الرقم الأعلى مش دايمًا الأسرع.</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفهم يعني إيه جيجاهرتز، وتفرق بين السرعة الأساسية وأقصى سرعة.</li><li>تعرف ليه الرقم الأعلى مش دايمًا الأسرع، وإيه اللي بيحدد الأداء فعلًا.</li><li>تفهم الكاش وإزاي تقرا أرقامه (L2 وL3) من صفحة الشركة.</li></ul></section>
+
+<h2>الجيجاهرتز يعني إيه</h2>
+<p>المعالج بيمشي على نبضة. كل نبضة بينفذ فيها خطوة صغيرة. لما الشركة تكتب <span class="ltr">3.5 GHz</span> معناها ٣.٥ مليار نبضة في الثانية. الرقم ده مش بيعني إن المعالج أسرع من غيره، لأنه بيعتمد على تصميم المعالج نفسه: معالج حديث بنبضة أقل ممكن ينفذ في النبضة أكتر من معالج قديم بنبضة أعلى.</p>
+
+<h2>سرعتين مش واحدة</h2>
+<p>صفحة الشركة بتكتب سرعتين، وخلطهم هو أشهر غلطة في المقارنة:</p>
+<ul>
+<li><b>السرعة الأساسية (Base):</b> السرعة اللي المعالج بيشتغل عليها في الشغل الطويل المستمر.</li>
+<li><b>أقصى سرعة (Boost أو Turbo):</b> أعلى سرعة بيوصلها لفترات قصيرة، لما يكون فيه شغل مستعجل والحرارة والكهربا تسمح.</li>
+</ul>
+<p>يعني رقم الـBoost هو سقف مش متوسط. ولو جبت معالج وقلبت على السرعة القصوى طول الوقت، ممكن ترجع للسرعة الأساسية تاني علشان الحرارة.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>نفس الأنوية، الفرق في السرعة بس</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>البند</th><th class="ltr">Ryzen 5 5600</th><th class="ltr">Ryzen 5 5600X</th></tr>
+<tr><td>الأنوية / Threads</td><td class="ltr">6 / 12</td><td class="ltr">6 / 12</td></tr>
+<tr><td>السرعة الأساسية</td><td class="ltr">3.5 GHz</td><td class="ltr">3.7 GHz</td></tr>
+<tr><td>أقصى سرعة</td><td class="ltr">up to 4.4 GHz</td><td class="ltr">up to 4.6 GHz</td></tr>
+<tr><td>كاش L3</td><td class="ltr">32 MB</td><td class="ltr">32 MB</td></tr>
+<tr><td>الاستهلاك</td><td class="ltr">65 W</td><td class="ltr">65 W</td></tr>
+<tr><td>السوكت</td><td class="ltr">AM4</td><td class="ltr">AM4</td></tr>
+</table></div>
+<p>المعالجين من نفس الجيل ونفس عدد الأنوية ونفس الكاش. الفرق اللي في الورق هو السرعة. ده نوع المقارنة اللي تنفع: نفس الحاجة، فرق واحد. لو قارنت معالج من جيل قديم بمعالج جديد بالجيجاهرتز بس، مش هتوصل لحاجة.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>الرقم الصغير اللي بيخدع</h2>
+<p>Intel Core i5-12400 سرعته الأساسية <span class="ltr">2.50 GHz</span> بس، وأقصى سرعة <span class="ltr">4.40 GHz</span>. لو شفت الرقم الأول لوحده هتفتكره بطيء، وهو في المهام القصيرة بيوصل ٤.٤. وعشان كده الشركة بتكتب الرقمين مع بعض، وإنت لازم تقرا الاتنين.</p>
+</section>
+
+<h2>الكاش</h2>
+<p>الكاش ذاكرة صغيرة جدًا وسريعة جدًا جوه المعالج نفسه. وظيفتها إنها تخلي البيانات اللي المعالج محتاجها حالًا قريبة منه، بدل ما يستنى الرام. بتتقسم لمستويات: L1 أصغرهم وأسرعهم، وبعدها L2، وبعدها L3 اللي بتتشاركها الأنوية.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>أرقام الكاش من صفحات الشركات</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>المعالج</th><th>L2</th><th>الكاش المشترك</th></tr>
+<tr><td class="ltr">AMD Ryzen 5 5600</td><td class="ltr">3 MB</td><td class="ltr">L3 32 MB</td></tr>
+<tr><td class="ltr">AMD Ryzen 5 5600G</td><td class="ltr">3 MB</td><td class="ltr">L3 16 MB</td></tr>
+<tr><td class="ltr">Intel Core i5-12400</td><td class="ltr">7.5 MB</td><td class="ltr">18 MB Smart Cache</td></tr>
+<tr><td class="ltr">Intel Core i5-13600K</td><td class="ltr">20 MB</td><td class="ltr">24 MB Smart Cache</td></tr>
+</table></div>
+<p>خد بالك إن أسماء المستويات مش متطابقة ١٠٠٪ بين الشركتين، وإنتل بتسمي الكاش المشترك <span class="ltr">Smart Cache</span>. المهم إن الرقم ده بيقول لك قد إيه ذاكرة سريعة جوه المعالج، وإنه بيتقاس جنب باقي الأرقام مش لوحده.</p>
+</section>
+
+<div class="note"><b>خلي بالك:</b> «الرقم الأعلى أسرع» مش قاعدة. الأداء بيتحدد من: عدد الأنوية ونوعها، تصميم الجيل، السرعة، الكاش، وسرعة الرام. عشان كده بنقرا المواصفات كلها مع بعض، وبنشوف مراجعات حقيقية للاستخدام اللي يهمك، مش رقم واحد على العلبة.</div>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>٣.٥ جيجاهرتز معناها إيه بالظبط؟</summary><p>حوالي ٣.٥ مليار نبضة في الثانية. النبضة مش خطوة كاملة، المعالج بينفذ فيها جزء من الأمر.</p></details><details><summary>إيه الفرق بين السرعة الأساسية وأقصى سرعة؟</summary><p>الأساسية هي سرعة الشغل المستمر، وأقصى سرعة سقف بيوصله لفترات قصيرة لما الحرارة والكهربا تسمح.</p></details><details><summary>ليه معالج ٢.٥٠ جيجاهرتز ممكن يبقى أسرع من معالج ٣.٥ في شغل معين؟</summary><p>لأن التصميم والجيل وعدد الأنوية والكاش بيفرقوا. الجيجاهرتز بتقارن بيه معالجات من نفس الجيل والتصميم، مش أي معالجين.</p></details><details><summary>الكاش بتاع المعالج بيعمل إيه؟</summary><p>بيخلي البيانات اللي المعالج محتاجها حالًا قريبة منه وسريعة، بدل ما يستنى الرام.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية</a></li><li><a href="https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html" rel="noopener" target="_blank">AMD Ryzen 5 5600X - المواصفات الرسمية</a></li><li><a href="https://www.amd.com/en/support/apu/amd-ryzen-processors/amd-ryzen-5-5000-g-series-desktop-processors-radeon-graphics/amd" rel="noopener" target="_blank">AMD Ryzen 5 5600G - المواصفات الرسمية</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-13600K - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-05.html" class="nav-a"><span>الدرس السابق →</span><b>٥. الأنوية والـThreads</b></a><a href="lesson-07.html" class="nav-a nxt"><span>← الدرس التالي</span><b>٧. رايزن ولا إنتل؟</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٩. التبريد | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="ليه المعالج بيسخن وإزاي تبرده.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٩. التبريد | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="ليه المعالج بيسخن وإزاي تبرده.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: المعالج (CPU)</a></p>
+<h1><span class="num">٩</span>التبريد</h1>
+<p class="promise">ليه المعالج بيسخن وإزاي تبرده.</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفهم ليه المعالج بيسخن، وإيه علاقة الاستهلاك بالحرارة.</li><li>تفرق بين مبرّد هواء ومبرّد مياه وتعرف إمتى تحتاج إيه.</li><li>تقرا TDP وTjmax من صفحة الشركة وتختار المبرّد على أساسهم.</li></ul></section>
+
+<h2>الحرارة جاية من الكهربا</h2>
+<p>المعالج بياخد كهربا وبيحوّل جزء كبير منها لحرارة. كل ما يسحب أكتر، يسخن أكتر. عشان كده أول رقم تبص عليه وانت بتختار مبرّد هو الاستهلاك، اللي بيتكتب <span class="ltr">TDP</span> عند AMD و<span class="ltr">Processor Base Power</span> عند إنتل.</p>
+
+<h2>المبرّد بيعمل إيه</h2>
+<p>المبرّد بينقل الحرارة من سطح المعالج للسوستة (Heatsink)، وبعدين لمروحة تطلعها بره. وبين المعالج والمبرّد فيه معجون حراري (Thermal Paste) بيملا الفراغات الدقيقة، لأنه من غير معجون كويس المبرّد مش هيلمس المعالج كويس مهما كان حجمه.</p>
+<p>وفي رقم تاني مهم: أقصى حرارة يشتغل عليها المعالج، مكتوب <span class="ltr">Tjmax</span> أو <span class="ltr">Max Operating Temperature</span>. ده الحد اللي فوقه المعالج بيحمي نفسه.</p>
+
+<h2>هواء ولا مياه</h2>
+<ul>
+<li><b>مبرّد هواء:</b> سوستة ومروحة. أبسط، مفيش خطر تسريب، وبياخد مساحة في الكيس.</li>
+<li><b>مبرّد مياه (AIO):</b> رادياتير ومضخة وخراطيم. بيساعد لو المساحة ضيقة، وفيه أجزاء متحركة أكتر.</li>
+</ul>
+<p>مهم: الأداء بيتحدد من موديل المبرّد وطريقة تركيبه، مش من كونه هواء ولا مياه. مفيش نوع «أحسن» في المطلق.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>تلات معالجات، وتلات حسابات مختلفة</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>المعالج</th><th>الاستهلاك الأساسي</th><th>أقصى استهلاك</th><th>أقصى حرارة</th></tr>
+<tr><td class="ltr">AMD Ryzen 5 5600</td><td class="ltr">65 W TDP</td><td class="ltr">65 W</td><td class="ltr">90 °C</td></tr>
+<tr><td class="ltr">Intel Core i5-12400</td><td class="ltr">65 W</td><td class="ltr">117 W</td><td class="ltr">100 °C</td></tr>
+<tr><td class="ltr">Intel Core i5-13600K</td><td class="ltr">125 W</td><td class="ltr">181 W</td><td class="ltr">100 °C</td></tr>
+</table></div>
+<p>بص على الـi5-12400: أساسي ٦٥ واط، لكن أقصى استهلاك ١١٧ واط. يعني لو حسبت على ٦٥ بس واخترت مبرّد على قد الرقم ده، المعالج ممكن يشتغل على ١١٧ واط في الفترات اللي بيزود فيها سرعته، والمبرّد يبقى مش ملاحق.</p>
+<p>وعلى الـ13600K الفرق أكبر: ١٢٥ أساسي و١٨١ أقصى. الرقمين دول هما اللي بيحددوا حجم المبرّد، مش رقم واحد.</p>
+<p>وAMD كاتبة إن الـRyzen 5 5600 بييجي معاه مبرّد <span class="ltr">Wraith Stealth</span> في العلبة، وأقصى حرارة ليه <span class="ltr">90 °C</span>. يعني في الحالة دي المبرّد اللي في العلبة متظبط على ٦٥ واط من المصنع.</p>
+</section>
+
+<h2>علامات إن التبريد مش كفاية</h2>
+<ul>
+<li>المروحة بتعلى جامد على طول حتى في الشغل البسيط.</li>
+<li>الأداء بيهدى بعد دقايق من اللعب أو التصدير.</li>
+<li>حرارة المعالج قريبة من Tjmax.</li>
+<li>الكيس سخن من بره بشكل واضح.</li>
+</ul>
+<p>المعالج بيحمي نفسه: لما يقرب من أقصى حرارة بيقلل سرعته (Throttling). لو ده بيحصل كتير، المشكلة في التبريد مش في المعالج نفسه.</p>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>شوف السرعة بتنزل بنفسك</h2>
+<p>افتح Task Manager، وبعدين Performance واختار CPU. هتلاقي السرعة الحالية مكتوبة. شغّل حاجة تقيلة وشوفها: لو طلعت لأقصى سرعة وبعد دقايق نزلت، يبقى الجهاز بيحمي نفسه من الحرارة أو من حدود الطاقة. ده مش عطل، ده نظام حماية شغال، بس معناه إن التبريد أو الكيس محتاج مراجعة.</p>
+</section>
+
+<div class="note"><b>خلي بالك:</b> المبرّد بيتقاس على أقصى استهلاك (Maximum Turbo Power) مش على الأساسي. وده الفرق اللي بيخلي ناس تشتري مبرّد على قد ٦٥ واط وتلاقي الجهاز بيهدي في الألعاب.</div>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>ليه المعالج بيسخن؟</summary><p>لأنه بياخد كهربا وبيحوّل جزء كبير منها لحرارة. كل ما يسحب أكتر يسخن أكتر.</p></details><details><summary>إيه الفرق بين Processor Base Power وMaximum Turbo Power؟</summary><p>الأول استهلاك الشغل المستمر، والتاني أقصى استهلاك لما السرعة تطلع. التبريد بيتحسب على التاني.</p></details><details><summary>بتختار المبرّد على أنهي رقم؟</summary><p>على أقصى استهلاك (Maximum Turbo Power أو أقصى TDP)، مش على الرقم الأساسي.</p></details><details><summary>إيه معنى Tjmax؟</summary><p>أقصى حرارة يشتغل عليها المعالج. لما يقرب منها بيقلل سرعته علشان يحمي نفسه.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - المواصفات الرسمية (TDP وTjmax والمبرّد المرفق)</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-12400 - المواصفات الرسمية (Processor Base / Turbo Power)</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-13600K - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-08.html" class="nav-a"><span>الدرس السابق →</span><b>٨. أسماء المعالجات</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>١٠. الرام يعني إيه</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
