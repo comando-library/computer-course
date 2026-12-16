@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٦. السعة والعمر والنسخ الاحتياطي | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="إزاي متخسرش ملفاتك.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٦. السعة والعمر والنسخ الاحتياطي | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="إزاي متخسرش ملفاتك.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: التخزين</a></p>
+<h1><span class="num">١٦</span>السعة والعمر والنسخ الاحتياطي</h1>
+<p class="promise">إزاي متخسرش ملفاتك.</p>
+<p class="organ">العضو: الذاكرة الطويلة</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تعرف تقرا سعة القرص صح، وتفهم ليه ٥٠٠ جيجا بتظهر ٤٦٥.</li><li>تفهم يعني إيه TBW وضمان، وإزاي تحسب عمر القرص.</li><li>تطبّق قاعدة النسخ الاحتياطي 3-2-1 على ملفاتك بنفسك.</li></ul></section>
+
+<h2>العضو: الذاكرة الطويلة</h2>
+<p>الذاكرة الطويلة عند الإنسان بتتأثر بالزمن. التخزين كمان ليه عمر، وسعة، وطريقة حماية. الدرس ده مش عن السرعة، هو عن إن ملفاتك تفضل موجودة.</p>
+
+<h2>السعة: ليه ٥٠٠ بتبقى ٤٦٥؟</h2>
+<p>دي نفس الحكاية اللي فكناها في درس ٢: الشركة بتحسب الجيجا بـ١,٠٠٠,٠٠٠,٠٠٠ بايت، وويندوز بيقسم على ١,٠٧٣,٧٤١,٨٢٤. النتيجة 465.66، وبيكتبها 465 GB. مفيش حاجة ناقصة.</p>
+<p>وفيه جزء تاني بيتخصم: نظام الملفات نفسه بيحجز مساحة للفهرسة وبعض البيانات. عشان كده الرقم اللي بتشوفه أقل شوية من الحساب النظري.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>TBW: عمر القرص مكتوب بالتايتابايت</h2>
+<p>الـSSD بيتكتب على العلبة رقم اسمه <b>TBW</b>، يعني Total Bytes Written: إجمالي البيانات اللي تقدر تكتبها على القرص قبل ما الضمان يخلص. Samsung 870 EVO مثلًا معلن إن السلسلة بتوصل لـ<span class="ltr">4,800 TBW</span> بضمان ٥ سنين (على أعلى سعة).</p>
+<p>يعني لو كتبت ١٠ جيجا كل يوم: <code class="bits">10 × 365 = 3,650 GB</code> في السنة، يعني حوالي <code class="bits">3.65 TB</code> في السنة. على قرص بـ600 TBW، ده حوالي <b>١٦٤ سنة</b> حسابيًا. الأرقام دي بتوريك إن الاستخدام العادي مش بيقرب من الحد.</p>
+<p>الرقم مش وعد بإن القرص هيعيش كل ده: فيه أعطال مفاجئة، وحرارة، وانقطاع كهربا. الرقم ده حد للضمان، مش ضمان للعمر.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>قاعدة 3-2-1 للنسخ الاحتياطي</h2>
+<p>CISA (وكالة الأمن السيبراني الأمريكية) بتوصي بقاعدة اسمها 3-2-1:</p>
+<ol>
+<li><b>٣ نسخ</b> من الملفات المهمة.</li>
+<li><b>نوعين مختلفين</b> من وسايط التخزين (مثلًا هارد وخدمة سحابية).</li>
+<li><b>نسخة واحدة بره المكان</b> اللي إنت فيه.</li>
+</ol>
+<p>وبتضيف حاجة مهمة: النسخ لازم تشتغل تلقائي وبانتظام، ولازم تجرّب تسترجع نسخة فعلًا، مش بس تتأكد إنها اتعملت. نسخة مش مجرّبة مش نسخة.</p>
+<p>مثال بسيط على جهاز واحد: ملفاتك على القرص الأساسي (نسخة ١)، ونسخة على هارد خارجي (نسخة ٢، وسيط مختلف)، ونسخة على خدمة سحابية (نسخة ٣، بره المكان).</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>كام صورة وكام فيديو في ١ تيرا؟</h2>
+<p>صورة موبايل بحجم ٤ ميجا: <code class="bits">1,024,000 ÷ 4 = 256,000</code> صورة تقريبًا في ١ تيرا (على الحساب العشري).</p>
+<p>وفيديو ١٠٨٠ بحجم ١ جيجا لكل ١٠ دقايق: <code class="bits">1,024 ÷ 1 = 1,024</code> مقطع، يعني حوالي ١٧٠ ساعة فيديو.</p>
+<p>الأرقام دي تقديرية لأن أحجام الملفات بتختلف، بس بتوريك إن ١ تيرا مساحة كبيرة فعلًا لو مش بتصور فيديو ٤ كي كل يوم.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الذاكرة الطويلة مش بتبلى بالاستخدام زي القرص.</b> الـSSD ليه حد كتابة، والـHDD ليه أجزاء ميكانيكية بتتآكل. الجسم بيتعب من الشغل، والقرص ليه عمر افتراضي محدد بالتصميم.</li>
+<li><b>النسخة الاحتياطية مش «ذكرى»، هي نسخة كاملة.</b> مش حاجة ناقصة، هي ملفات كاملة في مكان تاني.</li>
+<li><b>القرص مش بيحفظ للأبد.</b> أي وسيط تخزين ليه عمر، والنسخ الاحتياطي هو اللي بيحمي المعلومة، مش القرص نفسه.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>ليه قرص ٥٠٠ جيجا بيظهر في ويندوز ٤٦٥؟</summary><p>لأن الشركة بتحسب الجيجا بألف مليون بايت، وويندوز بيقسم على ١٠٧٣٧٤١٨٢٤. الفرق في طريقة الحساب.</p></details><details><summary>إيه معنى TBW؟</summary><p>إجمالي البيانات اللي تقدر تكتبها على القرص، وبيتكتب في الضمان.</p></details><details><summary>إيه قاعدة 3-2-1؟</summary><p>٣ نسخ من الملفات، على نوعين مختلفين من الوسايط، ونسخة واحدة بره المكان.</p></details><details><summary>نسخة احتياطية اتعملت ومحدش جرب يسترجعها. كفاية؟</summary><p>لأ. لازم تجرب الاسترجاع فعلًا، لأن نسخة مش مجرّبة مش مضمونة.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data" rel="noopener" target="_blank">CISA: Back Up Business Data (قاعدة 3-2-1)</a></li><li><a href="https://www.samsung.com/us/memory-storage/sata-ssd/870-evo-sata-2-5-ssd-1tb-sku-mz-77e1t0b-am/" rel="noopener" target="_blank">Samsung 870 EVO - TBW والضمان</a></li><li><a href="https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-hdd/data-sheet-western-digital-wd-blue-pc-hdd.pdf" rel="noopener" target="_blank">WD Blue 3.5-inch PC HDD - Data Sheet</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-15.html" class="nav-a"><span>الدرس السابق →</span><b>١٥. SATA وNVMe وM.2</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>١٧. كرت الشاشة (GPU)</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٥. SATA وNVMe وM.2 | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="أنواع الـSSD وإيه المناسب لجهازك.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٥. SATA وNVMe وM.2 | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="أنواع الـSSD وإيه المناسب لجهازك.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: التخزين</a></p>
+<h1><span class="num">١٥</span>SATA وNVMe وM.2</h1>
+<p class="promise">أنواع الـSSD وإيه المناسب لجهازك.</p>
+<p class="organ">العضو: الذاكرة الطويلة</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين M.2 وSATA وNVMe، وتعرف إن M.2 شكل مش بروتوكول.</li><li>تعرف إزاي تقرا اسم قرص وتعرف هو بيركب فين وبيتكلم إزاي.</li><li>تحسب الفرق بين واجهة SATA وواجهة PCIe بالأرقام.</li></ul></section>
+
+<h2>العضو: الذاكرة الطويلة</h2>
+<p>التخزين بيتوصل بالجهاز بطريقتين: إما كابل، أو شريحة صغيرة بتتحط في فتحة على اللوحة مباشرة. والفرق بين الطريقتين مش شكلي، هو فرق في سرعة الطريق اللي البيانات بتمشي فيه.</p>
+
+<h2>تلات أسماء بتتلخبط</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>الاسم</th><th>هو إيه بالظبط</th></tr>
+<tr><td class="ltr">SATA</td><td>واجهة قديمة بكابل، سرعتها 6 جيجابت في الثانية.</td></tr>
+<tr><td class="ltr">M.2</td><td>شكل الفتحة والشريحة: شريحة صغيرة مستطيلة بتتحط في اللوحة من غير كابل.</td></tr>
+<tr><td class="ltr">NVMe</td><td>بروتوكول اتصال مصمم للفلاش، بيمشي على خطوط PCIe. أسرع بكتير من SATA.</td></tr>
+</table></div>
+<p>الخلاصة اللي تحل اللخبطة: <b>M.2 شكل</b>، و<b>SATA وNVMe طريقة كلام</b>. ممكن تلاقي شريحة M.2 وهي شغالة SATA (أبطأ)، وممكن تلاقيها NVMe (أسرع). الشكل لوحده مش بيقول السرعة.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>سقف SATA والحقيقة اللي بتشوفها</h2>
+<p>واجهة SATA بتشتغل على <code class="bits">6 Gb/s</code>. حوّلها لميجابايت في الثانية: <code class="bits">6 × 1024 ÷ 8 = 768 MB/s</code>، وبعد خصم طريقة الترميز بيبقى السقف العملي حوالي <b>600 MB/s</b>.</p>
+<p>وعشان كده Samsung 870 EVO، وهو SSD ممتاز، معلن <span class="ltr">560 MB/s</span> قراءة. مش لأنه ضعيف، لأنه واقف على سقف الواجهة. أي SSD SATA هيفضل في المدى ده.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>نفس الشريحة على طريق أوسع</h2>
+<p>Samsung 990 PRO شريحة M.2 بتشتغل على PCIe 4.0 ببروتوكول NVMe، ومعلن <span class="ltr">7,450 MB/s</span> قراءة و<span class="ltr">6,900 MB/s</span> كتابة. يعني حوالي ١٣ ضعف الـSSD بتاع SATA في القراءة.</p>
+<p>بس الفرق ده بيبان لما تنقل ملفات كبيرة أو تشتغل على ملفات ضخمة. في فتح برنامج عادي، الفرق بين SSD SATA وSSD NVMe أصغر بكتير، لأن الوقت بيتوزع على حاجات تانية غير التخزين.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>قبل ما تشتري شريحة M.2</h2>
+<ol>
+<li>اقرا في دليل اللوحة الأم: الفتحة M.2 بتدعم SATA ولا NVMe ولا الاتنين، وأنهي جيل PCIe.</li>
+<li>اقرا في صفحة القرص: NVMe ولا SATA، وجيل PCIe كام.</li>
+<li>خد بالك من المقاس: فيه M.2 بمقاسات مختلفة (زي 2280). المقاس مكتوب في اسم القرص غالبًا.</li>
+</ol>
+<p>لو الفتحة PCIe 3.0 والقرص PCIe 4.0، القرص هيعمل لكن على سرعة الجيل الأقدم. مفيش ضرر، بس مش هتاخد كل السرعة اللي دفعت فيها.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>التخزين مش «ذاكرة» بالمعنى اللي في دماغك، هو مستودع.</b> مفيش تذكر ولا استرجاع بالمعنى الإنساني، فيه عناوين وبيانات بتتقرا.</li>
+<li><b>الشكل مش الوظيفة.</b> في الجسم الشكل بيدي فكرة عن الوظيفة، في الكمبيوتر لأ: شريحة M.2 ممكن تكون بطيئة أو سريعة، واللي بيفرق هو البروتوكول.</li>
+<li><b>الأسرع مش دايمًا اللي هتحس بيه.</b> قرص NVMe أسرع من SATA في الورق، لكن لو باقي الجهاز قديم، الفرق في الاستخدام اليومي هيبقى أقل من الأرقام.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>M.2 ده بروتوكول ولا شكل؟</summary><p>شكل: هو شكل الشريحة والفتحة. البروتوكول ممكن يكون SATA أو NVMe.</p></details><details><summary>إيه سقف واجهة SATA العملي؟</summary><p>حوالي 600 ميجابايت في الثانية، رغم إن الواجهة 6 جيجابت في الثانية.</p></details><details><summary>شريحة NVMe في فتحة PCIe 3.0 والقرص PCIe 4.0، إيه اللي بيحصل؟</summary><p>القرص بيشتغل، بس على سرعة PCIe 3.0 الأقل.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-pcie-4-0-nvme-ssd-4tb-sku-mz-v9p4t0b-am/" rel="noopener" target="_blank">Samsung 990 PRO 4TB - NVMe M.2 PCIe 4.0</a></li><li><a href="https://www.samsung.com/us/memory-storage/sata-ssd/870-evo-sata-2-5-ssd-1tb-sku-mz-77e1t0b-am/" rel="noopener" target="_blank">Samsung 870 EVO 1TB - SSD SATA</a></li><li><a href="https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-hdd/data-sheet-western-digital-wd-blue-pc-hdd.pdf" rel="noopener" target="_blank">WD Blue 3.5-inch HDD - واجهة SATA 6 Gb/s</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-14.html" class="nav-a"><span>الدرس السابق →</span><b>١٤. HDD وSSD</b></a><a href="lesson-16.html" class="nav-a nxt"><span>← الدرس التالي</span><b>١٦. السعة والعمر والنسخ الاحتياطي</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
