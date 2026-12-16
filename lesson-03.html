@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٣. الهاردوير والسوفتوير | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="الفرق وليه الاتنين محتاجين بعض.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٣. الهاردوير والسوفتوير | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="الفرق وليه الاتنين محتاجين بعض.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: أول ما تفتح الكيس</a></p>
+<h1><span class="num">٣</span>الهاردوير والسوفتوير</h1>
+<p class="promise">الفرق وليه الاتنين محتاجين بعض.</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين الهاردوير والسوفتوير بمثال تقدر تشوفه بنفسك.</li><li>تعرف الطبقات: الفيرموير، نظام التشغيل، التعريفات، البرامج.</li><li>تعرف تفرق بسرعة بين مشكلة هاردوير ومشكلة سوفتوير كبداية لتشخيص أي عطل.</li></ul></section>
+
+<h2>الفرق في جملة</h2>
+<p><b>الهاردوير</b> هو اللي تقدر تلمسه: المعالج والرام والهارد والشاشة. <b>السوفتوير</b> هو الأوامر والبرامج اللي بتقول للهاردوير يعمل إيه: ويندوز وكروم وألعابك. الهاردوير من غير سوفتوير جهاز ساكت، والسوفتوير من غير هاردوير ملوش مكان يشتغل عليه.</p>
+
+<h2>الطبقات من تحت لفوق</h2>
+<ol>
+<li><b>الهاردوير:</b> القطع نفسها.</li>
+<li><b>الفيرموير (BIOS / UEFI):</b> برنامج صغير جدًا متخزن على اللوحة الأم. أول ما تشغّل الجهاز هو اللي بيفحص القطع ويشغّل نظام التشغيل. هنفتحه في درس ٢٥.</li>
+<li><b>نظام التشغيل (Windows):</b> البرنامج الأكبر اللي بيدير الرام والتخزين والشاشة ويسيب باقي البرامج تستخدمهم.</li>
+<li><b>التعريفات (Drivers):</b> برامج صغيرة بتعلّم نظام التشغيل إزاي يتكلم مع قطعة معينة، زي كرت الشاشة أو الطابعة.</li>
+<li><b>البرامج (Apps):</b> كروم، ورد، الألعاب، وكل حاجة بتفتحها بإيدك.</li>
+</ol>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>ويندوز ١١ على جهاز قديم</h2>
+<p>خد جهاز بمعالج بنواتين ورام ٢ جيجا. الهاردوير شغال وسليم، لكن حسب مايكروسوفت ويندوز ١١ محتاج على الأقل:</p>
+<div class="tblw"><table class="tbl">
+<tr><th>القطعة</th><th>الحد الأدنى حسب مايكروسوفت</th></tr>
+<tr><td>المعالج</td><td>١ جيجاهرتز أو أسرع، ٢ نواة أو أكتر، ٦٤ بت</td></tr>
+<tr><td>الرام</td><td class="ltr">4 GB</td></tr>
+<tr><td>التخزين</td><td class="ltr">64 GB</td></tr>
+<tr><td>الفيرموير</td><td>UEFI مع Secure Boot</td></tr>
+<tr><td>TPM</td><td>إصدار 2.0</td></tr>
+<tr><td>كرت الشاشة</td><td>DirectX 12 أو أحدث مع تعريف WDDM 2.0</td></tr>
+</table></div>
+<p>الجهاز ده رامه ٢ جيجا، يعني أقل من الـ٤ المطلوبة، فمش مطابق. النتيجة: <b>الهاردوير سليم لكن السوفتوير مرفوض</b>. الحل هنا مش «إصلاح»، الحل ترقية رام أو إنك تكمل على نسخة ويندوز أقدم. ومايكروسوفت نفسها بتقول إن تطبيق PC Health Check بيقدر يفحص إذا جهازك مطابق.</p>
+</section>
+
+<h2>قاعدة مبدئية للتشخيص</h2>
+<p>دي قاعدة للبداية مش حكم نهائي:</p>
+<ul>
+<li>لو المشكلة بتظهر <b>قبل</b> ما ويندوز يحمّل (الشاشة سودا، صفّارة، مفيش صورة) يبقى غالبًا هاردوير أو فيرموير.</li>
+<li>لو ويندوز بيفتح بس <b>برنامج واحد</b> بيهنّج، يبقى غالبًا مشكلة في البرنامج ده.</li>
+<li>لو كل البرامج بطيئة، يبقى ممكن هاردوير (رام قليلة، هارد مليان) أو سوفتوير (برامج كتير بتفتح مع الويندوز). هنتعلم نفرّق في درس ٢٨.</li>
+</ul>
+<div class="note"><b>ليه ده مهم:</b> أغلب الناس بتشتري قطعة جديدة وهي المشكلة كانت في برنامج. التفريق بين الاتنين بيوفر فلوس.</div>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>ويندوز وكروم هاردوير ولا سوفتوير؟</summary><p>سوفتوير. ويندوز نظام تشغيل وكروم برنامج.</p></details><details><summary>إيه الفرق بين نظام التشغيل والتعريف (Driver)؟</summary><p>نظام التشغيل بيدير الجهاز كله. التعريف برنامج صغير بيعلّمه يتكلم مع قطعة معينة.</p></details><details><summary>الجهاز مبيطلعش صورة من أول ما تشغّله. المشكلة غالبًا فين؟</summary><p>قبل تحميل ويندوز، يعني غالبًا هاردوير أو فيرموير مش برنامج.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.microsoft.com/en-us/windows/windows-11-specifications" rel="noopener" target="_blank">Microsoft: Windows 11 system requirements</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-02.html" class="nav-a"><span>الدرس السابق →</span><b>٢. إزاي الكمبيوتر بيفكر</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>٤. المعالج ببساطة</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
