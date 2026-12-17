@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٩. الـVRAM وأداء الألعاب | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="الحقيقة من غير تسويق.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٩. الـVRAM وأداء الألعاب | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="الحقيقة من غير تسويق.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: كرت الشاشة واللوحة الأم</a></p>
+<h1><span class="num">١٩</span>الـVRAM وأداء الألعاب</h1>
+<p class="promise">الحقيقة من غير تسويق.</p>
+<p class="organ">العضو: العين</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفهم الـVRAM بتعمل إيه، وليه الرقم الكبير مش معناه أداء أعلى.</li><li>تحسب بنفسك عرض ناقل الذاكرة وتقارنه بالرقم الرسمي.</li><li>تقرا أرقام FPS اللي بتنشرها الشركة وتعرف حدودها.</li></ul></section>
+
+<h2>العضو: العين</h2>
+<p>العين ليها ذاكرة قصيرة بتشتغل عليها، والكرت كمان ليه ذاكرة خاصة اسمها <b>VRAM</b>. الفرق إن ذاكرة الكرت مش بتشيل برامج، هي بتشيل الصور والتفاصيل اللي الكرت بيرسمها في اللحظة.</p>
+
+<h2>الـVRAM بتشيل إيه</h2>
+<ul>
+<li>الصور والتفاصيل (Textures) اللي بتتلبس على المجسمات في اللعبة.</li>
+<li>بيانات المشهد اللي الكرت شغال عليه دلوقتي.</li>
+<li>الصور النهائية اللي بتتبعت للشاشة.</li>
+</ul>
+<p>لما الـVRAM تخلص، الكرت بيبدأ ينقل حاجات للرام، وده بيبطّئ كل حاجة. عشان كده الألعاب التقيلة على دقة عالية بتحتاج VRAM أكتر، مش لأن الكرت «أضعف».</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>احسب عرض الناقل بنفسك</h2>
+<p>AMD Radeon RX 7600: ناقل <span class="ltr">128-bit</span> وسرعة ذاكرة <span class="ltr">18 Gbps</span>. تعالى نحسب عرض الناقل (كم بيانات بتتحرك في الثانية):</p>
+<p style="text-align:center"><code class="bits">18,000,000,000 × 128 ÷ 8 = 288,000,000,000 bytes/s</code></p>
+<p>يعني <b>288 جيجابايت في الثانية</b>، وده بالظبط الرقم اللي AMD كاتبة على صفحتها (<span class="ltr">Memory Bandwidth: Up to 288 GB/s</span>). الحساب طلع نفس الرقم الرسمي.</p>
+<p>وAMD كاتبة كمان رقم تاني: <span class="ltr">Effective Memory Bandwidth: Up to 477 GB/s</span>، لأن الكرت عنده <span class="ltr">32 MB</span> كاش (Infinity Cache) بيقلل الحاجة للخروج للذاكرة. يعني الرقم الفعلي مش دايماً هو الأول.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>الفريم الواحد بياخد كام من الذاكرة؟</h2>
+<p>فريم 4K (3840×2160) بأربع بايتات للنقطة (أحمر وأخضر وأزرق وشفافية):</p>
+<p style="text-align:center"><code class="bits">3840 × 2160 × 4 = 33,177,600 bytes</code> يعني حوالي <b>31.6 ميجا</b> للفريم.</p>
+<p>وبمعدل 60 فريم في الثانية: <code class="bits">31.6 × 60 = 1,896 MB/s</code>، حوالي ١.٩ جيجا في الثانية. قارن ده بـ288 جيجا في الثانية: الفريم النهائي مش هو اللي بياكل الناقل، التفاصيل والصور هي اللي بتاكله.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>الـVRAM أكتر مش معناها FPS أكتر</h2>
+<p>الـFPS بيتحدد من قوة حساب الكرت وسرعة الذاكرة وعدد الفريمات اللي بيقدر يخلصها. الـVRAM سعة، زي حجم الشنطة: شنطة أكبر مش بتخليك تمشي أسرع، بس بتشيل أكتر.</p>
+<p>لو الـVRAM ناقصة، الأداء بينزل فجأة وبشكل واضح (تقريب وتقطيع). ولو كفاية، الزيادة مش بتزود FPS. عشان كده بنبص على الرقمين مع بعض: سعة VRAM وعرض الناقل.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الـVRAM مش ذاكرة بشرية، هي مخزن صور.</b> مفيش معنى ولا ترتيب، فيه بيانات بتتقرا بسرعة.</li>
+<li><b>الرقم الأكبر مش أداء أعلى.</b> كرت بـ12 جيجا مش بالضرورة أسرع من كرت بـ8 جيجا. السرعة من الحساب والناقل، والسعة من الحاجة.</li>
+<li><b>أرقام FPS اللي بتنشرها الشركة مش حكم محايد.</b> هي من جهاز اختبار بتاعهم وعلى إعدادات محددة. أي مقارنة حقيقية محتاجة نفس الجهاز ونفس الإعدادات.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>الـVRAM بتشيل إيه؟</summary><p>التفاصيل والصور اللي الكرت بيرسمها، وبيانات المشهد، والفريمات النهائية. مش برامج.</p></details><details><summary>احسب عرض ناقل RX 7600 لو ناقله 128-bit وسرعة ذاكرته 18 Gbps.</summary><p>18 مليار × 128 ÷ 8 = 288 جيجابايت في الثانية، وهو نفس الرقم الرسمي.</p></details><details><summary>كرت 12 جيجا VRAM أسرع من كرت 8 جيجا؟</summary><p>مش بالضرورة. السعة مش سرعة. الأداء بيتحدد من الحساب والناقل، والسعة بتحدد لو التفاصيل بتشيل ولا لأ.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html" rel="noopener" target="_blank">AMD Radeon RX 7600 - المواصفات الرسمية (VRAM وعرض الناقل)</a></li><li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/" rel="noopener" target="_blank">NVIDIA GeForce RTX 4060 - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-18.html" class="nav-a"><span>الدرس السابق →</span><b>١٨. الكرت الخارجي والـIntegrated</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>٢٠. اللوحة الأم</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>

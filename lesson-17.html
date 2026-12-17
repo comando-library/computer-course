@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>١٧. كرت الشاشة (GPU) | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="بيعمل إيه ومين محتاجه.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="١٧. كرت الشاشة (GPU) | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="بيعمل إيه ومين محتاجه.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: كرت الشاشة واللوحة الأم</a></p>
+<h1><span class="num">١٧</span>كرت الشاشة (GPU)</h1>
+<p class="promise">بيعمل إيه ومين محتاجه.</p>
+<p class="organ">العضو: العين</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تعرف كرت الشاشة بيعمل إيه بالظبط، وليه المعالج مش بيعمل شغله لوحده.</li><li>تشوف مواصفات كرت حقيقي من صفحة الشركة وتعرف أي رقم يهمك.</li><li>تفهم يعني إيه FPS، وإزاي الشركة بتقيسه.</li></ul></section>
+
+<h2>العضو: العين</h2>
+<p>العين في الجسم هي اللي بتحوّل النور لصورة تفهمها. في الكمبيوتر، <b>كرت الشاشة (GPU)</b> هو اللي بيحوّل أرقام لصورة بتشوفها. والمعالج مش بيعمل الشغل ده لوحده، لأنه مصمم لحاجة تانية خالص.</p>
+<p>الفرق في التصميم: المعالج عنده أنوية قليلة بس قوية، وبيتعامل مع مهام مختلفة. الكرت عنده آلاف الوحدات الصغيرة اللي بتعمل نفس النوع من الحساب في نفس الوقت. رسم الصورة هو نفس الحساب بيتكرر ملايين المرات، وده بالظبط اللي الكرت شاطر فيه.</p>
+
+<h2>بيشتغل مع مين</h2>
+<ol>
+<li>اللعبة بتحسب مكان كل حاجة في المشهد: الكاميرا، الشخصيات، الإضاءة. ده شغل المعالج.</li>
+<li>المعالج بيبعت الأوامر للكرت: ارسم إيه وفين.</li>
+<li>الكرت بيرسم المشهد ويحسب لون كل نقطة.</li>
+<li>الصورة بتطلع على الشاشة، والعملية بتتكرر عشرات أو مئات المرات في الثانية.</li>
+</ol>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>كرت حقيقي: AMD Radeon RX 7600</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>البند</th><th>القيمة</th><th>معناه</th></tr>
+<tr><td>وحدات الحساب (Compute Units)</td><td class="ltr">32</td><td>مجموعات من الوحدات اللي بترسم وتحسب.</td></tr>
+<tr><td>الأنوية الرسومية (Stream Processors)</td><td class="ltr">2048</td><td>الوحدات الصغيرة اللي بتنفذ الحسابات مع بعض.</td></tr>
+<tr><td>أقصى تردد</td><td class="ltr">2655 MHz</td><td>سرعة شغله القصوى.</td></tr>
+<tr><td>الذاكرة</td><td class="ltr">8 GB GDDR6</td><td>ذاكرة خاصة بالكرت، مش من الرام.</td></tr>
+<tr><td>عرض ناقل الذاكرة</td><td class="ltr">128-bit</td><td>عرض الطريق بين الشريحة وذاكرتها.</td></tr>
+<tr><td>الاستهلاك</td><td class="ltr">165 W</td><td>كهربا لوحده، غير باقي القطع.</td></tr>
+<tr><td>مصدر الطاقة المطلوب</td><td class="ltr">550 W</td><td>الباور اللي الجهاز محتاجه معاه.</td></tr>
+<tr><td>توصيلة الكهربا</td><td class="ltr">1x 8-pin</td><td>كابل زيادة من الباور للكرت.</td></tr>
+</table></div>
+<p>لاحظ آخر تلات سطور: الكرت لوحده بيسحب ١٦٥ واط، ومحتاج باور ٥٥٠ واط، وكابل كهربا خاص. يعني الكرت مش قطعة بتتحط وتنسى، هو بيغيّر حساب الكهربا والكيس كله.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>FPS يعني إيه؟</h2>
+<p>FPS اختصار Frames Per Second: كام صورة الكرت بيرسمها في الثانية. AMD كاتبة على صفحة RX 7600 أرقام لألعاب على دقة 1080p وأعلى إعدادات، ومنها <span class="ltr">178 FPS</span> في Apex Legends و<span class="ltr">76 FPS</span> في Star Wars Jedi: Survivor على إعدادات High.</p>
+<p>يعني في اللعبة التانية الكرت بيرسم ٧٦ صورة في الثانية. كل ما الرقم يعلى، الحركة تبان أنعم. والرقم ده بيتغير مع الدقة والإعدادات، مش ثابت.</p>
+<p>خلي بالك: الأرقام دي من الشركة المصنعة نفسها، وعلى جهاز اختبار بتاعهم. مش مقارنة محايدة بين الكروت، وبتتغير من لعبة للتانية.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الكرت مش بيشوف، هو بيحسب.</b> مفيش عين ولا إدراك. الكرت بياخد أرقام (مواقع، ألوان، إضاءة) وبيطلع أرقام تانية، والشاشة هي اللي بتحوّلهم لنور.</li>
+<li><b>العين البشرية بتترجم النور، والكرت بيرسمه من الأول.</b> العين بتستقبل صورة موجودة، والكرت بيبني الصورة من الصفر في كل فريم.</li>
+<li><b>الشاشة مش جزء من الكرت.</b> الكرت بيجهّز الصورة، والشاشة بتعرضها. ممكن تغيّر الشاشة من غير ما تغيّر الكرت، والعكس.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>إيه الفرق بين المعالج وكرت الشاشة في التصميم؟</summary><p>المعالج أنوية قليلة قوية لمهام مختلفة، والكرت آلاف الوحدات الصغيرة اللي بتعمل نفس الحساب مع بعض.</p></details><details><summary>FPS معناه إيه؟</summary><p>عدد الصور اللي الكرت بيرسمها في الثانية. كل ما يعلى، الحركة تبان أنعم.</p></details><details><summary>RX 7600 محتاج باور قد إيه؟</summary><p>الكرت نفسه 165 واط، وAMD بتوصي بمصدر طاقة 550 واط للجهاز كله.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html" rel="noopener" target="_blank">AMD Radeon RX 7600 - المواصفات الرسمية</a></li><li><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/" rel="noopener" target="_blank">NVIDIA GeForce RTX 4060 - المواصفات الرسمية</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-16.html" class="nav-a"><span>الدرس السابق →</span><b>١٦. السعة والعمر والنسخ الاحتياطي</b></a><a href="lesson-18.html" class="nav-a nxt"><span>← الدرس التالي</span><b>١٨. الكرت الخارجي والـIntegrated</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
