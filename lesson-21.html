@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٢١. السوكت والشيبسِت | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="ليه المعالج مش بيركب على أي لوحة.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٢١. السوكت والشيبسِت | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="ليه المعالج مش بيركب على أي لوحة.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: كرت الشاشة واللوحة الأم</a></p>
+<h1><span class="num">٢١</span>السوكت والشيبسِت</h1>
+<p class="promise">ليه المعالج مش بيركب على أي لوحة.</p>
+<p class="organ">العضو: الهيكل والأعصاب</p>
+<p class="meta">قراءة حوالي ٨ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تفرق بين السوكت والشيبسِت، وتعرف وظيفة كل واحد.</li><li>تعرف ليه فتحتين على نفس اللوحة مش بنفس السرعة.</li><li>تعرف إيه اللي تسأل عنه قبل ما تجمع معالج ولوحة.</li></ul></section>
+
+<h2>العضو: الهيكل والأعصاب</h2>
+<p>لو اللوحة هي الهيكل والأعصاب، فالسوكت هو المفصل اللي المعالج بيركب فيه، والشيبسِت هو العقدة اللي بتوزع الإشارات على الأعصاب. الاتنين مختلفين، والناس بتخلط بينهم كتير.</p>
+
+<h2>السوكت</h2>
+<p>السوكت هو الشكل الفيزيائي للفتحة. AM4 عند AMD، وLGA1700 عند إنتل. المعالج بيتركب في سوكت واحد بس، ومفيش محولات. الشركات بتغيّر السوكت كل جيلين أو تلاتة، وده اللي بيحدد هل تقدر تطور المعالج من غير ما تغيّر اللوحة.</p>
+<p>AMD كاتبة على صفحة Ryzen 5 5600 الشيبسِت اللي بتدعمه: <span class="ltr">X570, X470, X370, B550, B450, B350, A520</span>. وإنتل كاتبة نفس السوكت <span class="ltr">FCLGA1700</span> للـi5-12400 (جيل ١٢) والـi5-13600K (جيل ١٣).</p>
+
+<h2>الشيبسِت</h2>
+<p>الشيبسِت شريحة على اللوحة بتنظم المنافذ: كام USB، كام SATA، وأنهي فتحات PCIe بتيجي منه وأنهي بتيجي من المعالج مباشرة. وده الفرق اللي بيخلي فتحتين على نفس اللوحة مش بنفس السرعة.</p>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>نفس اللوحة، سرعتين مختلفتين</h2>
+<p>على ASUS PRIME B550M-A:</p>
+<div class="tblw"><table class="tbl">
+<tr><th>الفتحة</th><th>مصدرها</th><th>السرعة</th></tr>
+<tr><td class="ltr">PCIe x16 (كرت الشاشة)</td><td>من المعالج</td><td class="ltr">PCIe 4.0 x16</td></tr>
+<tr><td class="ltr">M.2_1 (شريحة التخزين الأولى)</td><td>من المعالج</td><td class="ltr">PCIe 4.0 x4 أو SATA</td></tr>
+<tr><td class="ltr">M.2_2 (الشريحة التانية)</td><td>من الشيبسِت</td><td class="ltr">PCIe 3.0 x4 أو SATA</td></tr>
+<tr><td class="ltr">2 x PCIe x1</td><td>من الشيبسِت</td><td class="ltr">PCIe 3.0 x1</td></tr>
+</table></div>
+<p>يعني لو حطيت شريحة NVMe سريعة في M.2_1 هتاخد سرعة PCIe 4.0، ولو حطيت نفس الشريحة في M.2_2 هتشتغل على PCIe 3.0. القرص سليم، بس الفتحة أبطأ. ده أشهر سبب إن حد بيشتري قرص سريع ومش بياخد سرعته.</p>
+</section>
+
+<section class="example"><h2><span class="tag">مثال عملي</span>قبل ما تجمع معالج ولوحة</h2>
+<ol>
+<li><b>السوكت:</b> المعالج AM4 يبقى اللوحة AM4، والمعالج LGA1700 يبقى اللوحة LGA1700.</li>
+<li><b>الشيبسِت:</b> هل بيدعم الجيل ده من المعالجات؟ صفحة اللوحة فيها قايمة المعالجات المدعومة.</li>
+<li><b>الرام:</b> اللوحة DDR4 ولا DDR5، وأقصى سرعة رسمية كام.</li>
+<li><b>الـBIOS:</b> لو المعالج جيل جديد على لوحة قديمة، ممكن تحتاج تحديث BIOS قبل ما يشتغل. ده مكتوب في صفحة اللوحة.</li>
+</ol>
+<p>الأربعة دول قبل أي شراء. بعدهم بيجي الكلام عن الكيس والباور، وده اللي جاي في الوحدة الجاية.</p>
+</section>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الشيبسِت مش «عقل تاني».</b> هو موزّع منافذ، مش بيحسب ومش بيقرر. الحساب في المعالج.</li>
+<li><b>المفصل في الجسم مش بيتغير، السوكت بيتغير كل جيلين.</b> لو غيّرت السوكت، بتغيّر اللوحة، وساعات الرام كمان.</li>
+<li><b>رقم الشيبسِت الأكبر مش دايمًا اللي تحتاجه.</b> اللوحات الغالية بتزود منافذ وإمكانيات تعديل، مش سرعة. اختار على قد احتياجك.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>إيه الفرق بين السوكت والشيبسِت؟</summary><p>السوكت هو الفتحة اللي المعالج بيركب فيها، والشيبسِت شريحة بتنظم المنافذ والطرق على اللوحة.</p></details><details><summary>ليه شريحة M.2 في فتحة معينة بتكون أبطأ؟</summary><p>لأن بعض الفتحات بتاخد خطوطها من الشيبسِت (زي PCIe 3.0)، وغيرها بياخدها من المعالج مباشرة (PCIe 4.0).</p></details><details><summary>إيه أول حاجة تتأكد منها قبل ما تشتري معالج ولوحة؟</summary><p>إن السوكت واحد، وإن الشيبسِت واللوحة بيدعموا الجيل ده من المعالجات.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.asus.com/motherboards-components/motherboards/prime/prime-b550m-a/techspec/" rel="noopener" target="_blank">ASUS PRIME B550M-A - المواصفات الرسمية (الفتحات ومصدرها)</a></li><li><a href="https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html" rel="noopener" target="_blank">AMD Ryzen 5 5600 - السوكت والشيبسِت المدعومة</a></li><li><a href="https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/specifications.html" rel="noopener" target="_blank">Intel Core i5-13600K - السوكت FCLGA1700</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-20.html" class="nav-a"><span>الدرس السابق →</span><b>٢٠. اللوحة الأم</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>٢٢. مزود الطاقة</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
