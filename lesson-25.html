@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>٢٥. أول تشغيل: BIOS/UEFI | كورس الكمبيوتر من الألف للياء</title>
+<meta name="description" content="إيه اللي تعمله أول ما يفتح.">
+<meta name="theme-color" content="#06090e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="أبوسحلي تك">
+<meta property="og:title" content="٢٥. أول تشغيل: BIOS/UEFI | كورس الكمبيوتر من الألف للياء">
+<meta property="og:description" content="إيه اللي تعمله أول ما يفتح.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo"></span><span>أبوسحلي تك<small>كورس الكمبيوتر من الألف للياء</small></span></a>
+<a class="btn-s" href="index.html#curriculum">كل الدروس</a>
+</div></header>
+<main class="wrap lesson">
+<p class="crumb"><a href="index.html#curriculum">الوحدة: الباور والكيس والتجميع</a></p>
+<h1><span class="num">٢٥</span>أول تشغيل: BIOS/UEFI</h1>
+<p class="promise">إيه اللي تعمله أول ما يفتح.</p>
+<p class="organ">العضو: الجسم كله</p>
+<p class="meta">قراءة حوالي ٧ دقايق · وفيديو قصير مع كل درس هيتنزل على قناة أبوسحلي تك</p>
+<section class="goal"><h2>هتطلع من الدرس ده بإيه</h2><ul><li>تعرف الـBIOS/UEFI بيعمل إيه أول ما تدوس زرار التشغيل.</li><li>تعرف إيه اللي تراجعه وتظبطه في أول تشغيل.</li><li>تعرف ليه ويندوز ١١ محتاج UEFI وSecure Boot وTPM.</li></ul></section>
+
+<h2>العضو: الجسم كله، وأول ما يصحى</h2>
+<p>أول ما تدوس زرار التشغيل، مفيش ويندوز لسه. فيه برنامج صغير متخزن على اللوحة الأم اسمه <b>BIOS</b> أو <b>UEFI</b>. هو اللي بيفحص الأعضاء، وبعدين بيسلّم الشغل لنظام التشغيل. اللوحة في المثال عندها <span class="ltr">256 Mb Flash ROM, UEFI AMI BIOS</span>.</p>
+
+<h2>بيعمل إيه بالترتيب</h2>
+<ol>
+<li>بيتأكد إن المعالج شغال والرام متقراة.</li>
+<li>بيشغّل كرت الشاشة الأساسي علشان تشوف الشاشة.</li>
+<li>بيدوّر على قرص فيه نظام تشغيل.</li>
+<li>بيسلّمه الشغل، وبيبدأ ويندوز.</li>
+</ol>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>أول حاجات تراجعها</h2>
+<div class="tblw"><table class="tbl">
+<tr><th>الحاجة</th><th>تشوف إيه</th></tr>
+<tr><td>المعالج</td><td>الاسم والسرعة. لو غلط، يبقى حاجة مش راكبة صح.</td></tr>
+<tr><td>الرام</td><td>السعة الكلية. لو ٨ بدل ١٦، شريحة مش متقراة.</td></tr>
+<tr><td>سرعة الرام</td><td>واقفة على 2133 أو 2400؟ فعّل بروفايل XMP/EXPO للسرعة الرسمية (درس ١٣).</td></tr>
+<tr><td>ترتيب التشغيل (Boot)</td><td>القرص اللي عليه ويندوز يكون الأول.</td></tr>
+<tr><td>الحرارة</td><td>حرارة المعالج في وضع الخمول. لو عالية من غير شغل، المبرّد مش متثبت.</td></tr>
+<tr><td>الوقت والتاريخ</td><td>لو غلط كل مرة، البطارية الصغيرة على اللوحة محتاجة تغيير.</td></tr>
+</table></div>
+</section>
+
+<section class="example"><h2><span class="tag">مثال بأرقام</span>متطلبات ويندوز ١١ اللي بتتظبط من هنا</h2>
+<p>مايكروسوفت بتشترط لويندوز ١١: <span class="ltr">UEFI</span> مع <span class="ltr">Secure Boot</span>، و<span class="ltr">TPM 2.0</span>، ومعالج ٦٤ بت بنواتين، ورام <span class="ltr">4 GB</span>، وتخزين <span class="ltr">64 GB</span>، وكرت شاشة بيدعم <span class="ltr">DirectX 12</span> مع <span class="ltr">WDDM 2.0</span>.</p>
+<p>الـUEFI وSecure Boot بيتظبطوا من إعدادات اللوحة. واللوحة في المثال فيها رأس TPM، وده اللي بيخلي التثبيت يعدي من غير مشاكل.</p>
+</section>
+
+<div class="note warn"><b>خلي بالك:</b> الـBIOS مش برنامج عادي، وإعداداته بتتحكم في كهربا وسرعات. متغيّرش حاجة مش فاهمها. لو خربت حاجة، فيه خيار اسمه تحميل الإعدادات الافتراضية (Load Optimized Defaults)، ومعظم اللوحات فيها طريقة استرجاع للـBIOS لو فشل التحديث.</div>
+
+<h2>فين التشبيه بيقف</h2>
+<ul>
+<li><b>الجسم بيصحى لوحده، الكمبيوتر محتاج برنامج يفحصه.</b> الـBIOS هو الفحص الأول، مش وعي.</li>
+<li><b>الـBIOS مش نظام تشغيل.</b> هو برنامج صغير جوه اللوحة، ووظيفته يجهّز ويحمّل، مش يشغّل برامجك.</li>
+<li><b>الفحص مش تشخيص.</b> الـBIOS بيقول القطعة موجودة ولا لأ، مش بيقول هي كويسة ولا تعبانة.</li>
+</ul>
+
+<section class="check"><h2>اختبر نفسك</h2><details><summary>إيه الـBIOS/UEFI؟</summary><p>برنامج صغير متخزن على اللوحة الأم، بيفحص القطع ويحمّل نظام التشغيل.</p></details><details><summary>الرام ١٦ جيجا لكن الـBIOS شايف ٨. إيه الاحتمال؟</summary><p>شريحة رام مش متقراة، غالبًا مش متثبتة كويس أو في فتحة مش شغالة.</p></details><details><summary>إيه متطلبات ويندوز ١١ اللي بتتظبط من الـBIOS؟</summary><p>UEFI وSecure Boot وTPM 2.0.</p></details></section>
+<section class="sources"><h2>المصادر</h2><ul><li><a href="https://www.microsoft.com/en-us/windows/windows-11-specifications" rel="noopener" target="_blank">Microsoft: Windows 11 system requirements</a></li><li><a href="https://www.asus.com/motherboards-components/motherboards/prime/prime-b550m-a/techspec/" rel="noopener" target="_blank">ASUS PRIME B550M-A - الـBIOS ورأس TPM</a></li><li><a href="https://www.intel.com/content/www/us/en/gaming/extreme-memory-profile-xmp.html" rel="noopener" target="_blank">Intel: بروفايل XMP للرام</a></li></ul><p class="muted">آخر مراجعة للمعلومات: ١٦ ديسمبر ٢٠٢٦. لو لقيت حاجة اتغيرت قول لنا.</p></section>
+<nav class="pager"><a href="lesson-24.html" class="nav-a"><span>الدرس السابق →</span><b>٢٤. تجميع كمبيوتر خطوة بخطوة</b></a><a href="index.html#curriculum" class="nav-a nxt"><span>← الدرس التالي (قريبًا)</span><b>٢٦. نظام التشغيل</b></a></nav>
+</main>
+<footer class="foot"><div class="wrap">
+<p>أبوسحلي تك · كورس الكمبيوتر من الألف للياء</p>
+<p class="muted">كل معلومة تقنية في الكورس بنراجعها على مصدر رسمي ونكتب تاريخ آخر مراجعة تحتها.</p>
+</div></footer>
+</body></html>
